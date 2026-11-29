@@ -168,7 +168,7 @@ The [examples](https://github.com/Celerium/Celerium.PokeAPI/tree/main/examples) 
 The module has **53** public functions in **12** categories that cover all **149** endpoints tracked in [endpoints.csv](https://github.com/Celerium/Celerium.PokeAPI/blob/main/docs/endpoints.csv). Every endpoint function is a read-only `Get-` function.
 
 | Category | Functions |
-|----------|-----------|
+| ---------- | ----------- |
 | Berry | `Get-PokeBerry` `Get-PokeBerryFirmness` `Get-PokeBerryFlavor` |
 | Contest | `Get-PokeContestType` `Get-PokeContestEffect` `Get-PokeContestSuperEffect` |
 | Currency | `Get-PokeCurrency` |
@@ -186,28 +186,6 @@ The module has **53** public functions in **12** categories that cover all **149
 Every function of the module is exported, including the internal helpers.
 
 Some endpoints do not support names and only accept an `-Id` (`Get-PokeMachine`, `Get-PokeContestEffect`, `Get-PokeContestSuperEffect`, `Get-PokeEvolutionChain`, `Get-PokePokemonCharacteristic`).
-
-### Upgrading from 2.x
-
-Version 3.0.0 aligns the module with the other Celerium modules.
-
-- :warning: **Breaking:** `Get-PokeItemPrice` was removed. The `/item-price` endpoint is not in the PokeAPI OpenAPI spec and the live endpoint returns a 400 (Bad Request)
-
-Every other function & parameter still works, the older names are kept as aliases:
-
-| 2.x name | 3.0.0 name |
-|------------|------------|
-| `Add-PokeBaseURI` & `Set-PokeBaseURI` | `Add-PokeAPIBaseURI` (`Set-PokeAPIBaseURI` alias) |
-| `Get-PokeBaseURI` & `Remove-PokeBaseURI` | `Get-PokeAPIBaseURI` & `Remove-PokeAPIBaseURI` |
-| `Export-`, `Get-`, `Import-`, `Initialize-`, & `Remove-PokeModuleSettings` | `*-PokeAPIModuleSettings` |
-| `-PokeConfPath`, `-PokeConfFile`, & `-OpenConfFile` | `-PokeAPIConfigPath`, `-PokeAPIConfigFile`, & `-OpenConfigFile` |
-| `Invoke-PokeRequest`, `Get-PokeResponse`, `ConvertTo-PokeQueryString`, & `Get-PokeMetaData` | `Invoke-PokeAPIRequest`, `Get-PokeAPIResponse`, `ConvertTo-PokeAPIQueryString`, & `Get-PokeAPIMetaData` |
-| `Remove-PokeCache` | `Remove-PokeAPICache` |
-| `-AllPages` | `-AllResults` |
-
-- The base uri is stored in the `$PokeAPIModuleBaseUri` variable (was `$PokeBaseURI`), use `Get-PokeAPIBaseURI` to read it. Configuration files saved by 2.x are still loaded
-- The troubleshooting variables are now `$Invoke_PokeAPIRequest_Parameters` & `$<FunctionName>_Parameters` (such as `$Get_PokePokemon_Parameters`)
-- The documentation links now point to `https://celerium.github.io/Celerium.PokeAPI/site/<Category>/<Function>.html` with PascalCase categories
 
 ### Development
 
