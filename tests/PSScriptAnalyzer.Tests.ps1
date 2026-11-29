@@ -96,12 +96,29 @@ param (
         $ModulePath = Get-TestModulePath -ModuleName $ModuleName -Version $Version -BuildTarget $BuildTarget
 
         $AnalyzerParams = @{
-            Path        = $ModulePath
-            Recurse     = $true
             ExcludeRule = 'PSUseSingularNouns', 'PSAvoidUsingConvertToSecureStringWithPlainText', 'PSAvoidUsingPlainTextForPassword', 'PSAvoidUsingUsernameAndPasswordParams'
             Severity    = 'Warning', 'Error'
         }
-        $AnalyzerResults = @(Invoke-ScriptAnalyzer @AnalyzerParams)
+
+        # Analyzing the folder with -Recurse in Windows PowerShell 5.1 can throw
+        # "Collection was modified; enumeration operation may not execute." (PSScriptAnalyzer
+        # analyzes files in parallel), so each file is analyzed on its own and retried on that error
+        $AnalyzerResults = @(
+            foreach ($File in (Get-ChildItem -Path $ModulePath -Include *.ps1, *.psm1, *.psd1 -Recurse)) {
+                $Attempt = 0
+                while ($true) {
+                    $Attempt++
+                    try {
+                        Invoke-ScriptAnalyzer -Path $File.FullName @AnalyzerParams -ErrorAction Stop
+                        break
+                    }
+                    catch {
+                        if ($Attempt -ge 3) { throw }
+                        Start-Sleep -Milliseconds 250
+                    }
+                }
+            }
+        )
 
     }
 
