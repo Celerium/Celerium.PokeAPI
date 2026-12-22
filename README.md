@@ -188,7 +188,7 @@ The module is built from the files in this repository with the scripts in the [b
 |New-Command.ps1     |Regenerates the public functions, the manifest entries, & `docs/endpoints.csv` from `build/EndpointDefinitions.psd1`|
 |Get-PokeAPISpec.ps1         |(PowerShell 7+) Downloads the online spec (YAML) & saves it as `docs/PokeAPI-<version>.json`                 |
 |Compare-PokeAPISpec.ps1     |Compares the newest local spec in `docs` with the online spec & optionally updates it                         |
-|Invoke-ModuleBuild.ps1      |Builds the module & the spec into `build/Celerium.PokeAPI/<version>`                                         |
+|Invoke-ModuleBuild.ps1      |Builds the module into `build/Celerium.PokeAPI/<version>` (the manifest & a single `.psm1`, not committed)   |
 |Invoke-PesterTests.ps1      |Runs the Pester tests against the source or built module                                                     |
 |Invoke-HelpContent.ps1      |Regenerates the GitHub pages documentation in `docs` with Microsoft.PowerShell.PlatyPS                       |
 |Publish-CeleriumModule.ps1  |Publishes the built module to the PowerShell Gallery                                                         |
