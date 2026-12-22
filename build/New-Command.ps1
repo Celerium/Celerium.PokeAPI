@@ -2,7 +2,7 @@
 .NOTES
     Copyright 1990-2027 Celerium
 
-    NAME: New-PublicFunctions.ps1
+    NAME: New-Command.ps1
     Type: PowerShell
 
         AUTHOR:  David Schulte
@@ -14,7 +14,7 @@
     Generates the public PokeAPI functions, the endpoint tracking CSV, & the manifest export lists
 
 .DESCRIPTION
-    The New-PublicFunctions.ps1 script reads build\EndpointDefinitions.psd1 and generates the following:
+    The New-Command.ps1 script reads build\EndpointDefinitions.psd1 and generates the following:
 
         - One public function per endpoint definition in Celerium.PokeAPI\Public\<Category>
         - The endpoint tracking CSV in docs\endpoints.csv
@@ -53,12 +53,12 @@
     Default value: https://celerium.github.io/Celerium.PokeAPI
 
 .EXAMPLE
-    .\New-PublicFunctions.ps1
+    .\New-Command.ps1
 
     Regenerates all public functions, docs\endpoints.csv, and the manifest export lists
 
 .EXAMPLE
-    .\New-PublicFunctions.ps1 -WhatIf
+    .\New-Command.ps1 -WhatIf
 
     Shows which files would be written without writing them
 
@@ -105,7 +105,7 @@ Write-Verbose "START - $(Get-Date -Format yyyy-MM-dd-HH:mm)"
 
 #Region     [ Functions ]
 
-function Sort-Ordinal {
+function Get-OrdinalSortedItem {
     # Culture independent sorting so that Windows, Linux, & macOS generate identical files
     # The sorted items are returned (the input array is never sorted in place)
     param (
@@ -507,8 +507,8 @@ foreach ($Folder in @(Get-ChildItem -Path $PublicPath -Directory -ErrorAction Si
 
 #Region     [ Manifest ]
 
-$PrivateFiles   = @(Sort-Ordinal -Items @(Get-ChildItem -Path $PrivatePath -Filter '*.ps1' -Recurse -File) -Key { $_.FullName.Substring($ModulePath.Length + 1) -replace '\\', '/' })
-$PublicFiles    = @(Sort-Ordinal -Items @($GeneratedFiles) -Key { $_.Substring($ModulePath.Length + 1) -replace '\\', '/' })
+$PrivateFiles   = @(Get-OrdinalSortedItem -Items @(Get-ChildItem -Path $PrivatePath -Filter '*.ps1' -Recurse -File) -Key { $_.FullName.Substring($ModulePath.Length + 1) -replace '\\', '/' })
+$PublicFiles    = @(Get-OrdinalSortedItem -Items @($GeneratedFiles) -Key { $_.Substring($ModulePath.Length + 1) -replace '\\', '/' })
 
 $ModuleFileEntries = @(
     foreach ($File in $PrivateFiles) { $File.FullName.Substring($ModulePath.Length + 1) -replace '\\', '/' }
@@ -535,8 +535,8 @@ foreach ($File in @(@($PrivateFiles.FullName) + @($PublicFiles))) {
 }
 
 $NestedModules      = ($ModuleFileEntries | ForEach-Object { "                    '$_'" }) -join ",`n"
-$ExportedFunctions  = (@(Sort-Ordinal -Items @($AllFunctions | Select-Object -Unique)) | ForEach-Object { "        '$_'" }) -join ",`n"
-$ExportedAliases    = (@(Sort-Ordinal -Items @($AllAliases | Select-Object -Unique)) | ForEach-Object { "        '$_'" }) -join ",`n"
+$ExportedFunctions  = (@(Get-OrdinalSortedItem -Items @($AllFunctions | Select-Object -Unique)) | ForEach-Object { "        '$_'" }) -join ",`n"
+$ExportedAliases    = (@(Get-OrdinalSortedItem -Items @($AllAliases | Select-Object -Unique)) | ForEach-Object { "        '$_'" }) -join ",`n"
 
 $Manifest = [System.IO.File]::ReadAllText($ManifestPath)
 $Manifest = [regex]::Replace($Manifest, '(?s)    NestedModules = .*?(?=\r?\n\r?\n    # Functions to export)', "    NestedModules = @(`n$NestedModules`n    )")
@@ -583,7 +583,7 @@ foreach ($Manual in $ManualFunctions) {
     $PublicRows = @($PublicRows) + [PSCustomObject]@{ Category = $Manual.Category; EndpointUri = $Manual.EndpointUri; Method = 'GET'; Function = $Manual.Function; Example = $Manual.Example; Complete = 'Yes'; Notes = $Manual.Notes }
 }
 
-foreach ($Row in (Sort-Ordinal -Items @($PublicRows) -Key { "$($_.Category)`t$($_.Function)`t$($_.EndpointUri)" })) { $CsvRows.Add($Row) }
+foreach ($Row in (Get-OrdinalSortedItem -Items @($PublicRows) -Key { "$($_.Category)`t$($_.Function)`t$($_.EndpointUri)" })) { $CsvRows.Add($Row) }
 
 # Written with LF line endings on every platform so that the file is identical on Windows, Linux, & macOS
 Write-PokeFile -Path $CsvPath -Content (@($CsvRows | ConvertTo-Csv -NoTypeInformation) -join "`n")

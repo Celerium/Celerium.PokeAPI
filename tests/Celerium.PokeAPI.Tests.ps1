@@ -241,17 +241,17 @@ Describe "Testing the [ $BuildTarget ] version of [ $ModuleName ]" {
             Join-Path -Path $RootPath -ChildPath ($Manifest.PrivateData.PSData.IconUri -replace '^.*?/heads/main/', '') | Should -Exist
         }
 
-        It 'Module contains only PowerShell files & the OpenAPI spec' {
+        It 'Module contains only PowerShell files' {
+            # The API spec stays in the docs folder, the built module does not contain it
             $Files = @(Get-ChildItem -Path (Split-Path -Path $Module.Path -Parent) -Recurse -File)
-            $Files | Where-Object { $_.Extension -notin '.ps1', '.psm1', '.psd1', '.json' } | Should -BeNullOrEmpty
+            $Files | Where-Object { $_.Extension -notin '.ps1', '.psm1', '.psd1' } | Should -BeNullOrEmpty
         }
 
-        It 'Built module contains the manifest, a single psm1, & the newest OpenAPI spec' -Skip:($BuildTarget -ne 'built') {
+        It 'Built module contains only the manifest & a single psm1' -Skip:($BuildTarget -ne 'built') {
             $BuiltPath = Split-Path -Path $Module.Path -Parent
             Join-Path -Path $BuiltPath -ChildPath "$ModuleName.psd1" | Should -Exist
             Join-Path -Path $BuiltPath -ChildPath "$ModuleName.psm1" | Should -Exist
-            Join-Path -Path $BuiltPath -ChildPath (Split-Path -Path (Get-TestSpecPath) -Leaf) | Should -Exist
-            @(Get-ChildItem -Path $BuiltPath -Filter '*.ps1' -Recurse) | Should -BeNullOrEmpty
+            @(Get-ChildItem -Path $BuiltPath -Recurse -File).Count | Should -Be 2
         }
 
         It 'Uses PascalCase folder names' {

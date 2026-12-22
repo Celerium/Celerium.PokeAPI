@@ -1,6 +1,6 @@
 #
 # Source of truth for every PokeAPI endpoint documented at https://pokeapi.co/docs/v2
-# Used by New-PublicFunctions.ps1 to generate the public functions & docs/endpoints.csv
+# Used by New-Command.ps1 to generate the public functions & docs/endpoints.csv
 #
 #   Category    Folder (and documentation category) the function belongs to
 #   Function    Public function name (GET = Get-Poke*)

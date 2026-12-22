@@ -185,7 +185,7 @@ The module is built from the files in this repository with the scripts in the [b
 |Script                      |Description                                                                                                  |
 |----------------------------|-------------------------------------------------------------------------------------------------------------|
 |Install-Prerequisites.ps1   |Installs the latest ModuleBuilder, Pester, Microsoft.PowerShell.PlatyPS, PSScriptAnalyzer, & powershell-yaml |
-|New-PublicFunctions.ps1     |Regenerates the public functions, the manifest entries, & `docs/endpoints.csv` from `build/EndpointDefinitions.psd1`|
+|New-Command.ps1     |Regenerates the public functions, the manifest entries, & `docs/endpoints.csv` from `build/EndpointDefinitions.psd1`|
 |Get-PokeAPISpec.ps1         |(PowerShell 7+) Downloads the online spec (YAML) & saves it as `docs/PokeAPI-<version>.json`                 |
 |Compare-PokeAPISpec.ps1     |Compares the newest local spec in `docs` with the online spec & optionally updates it                         |
 |Invoke-ModuleBuild.ps1      |Builds the module & the spec into `build/Celerium.PokeAPI/<version>`                                         |
@@ -193,18 +193,18 @@ The module is built from the files in this repository with the scripts in the [b
 |Invoke-HelpContent.ps1      |Regenerates the GitHub pages documentation in `docs` with Microsoft.PowerShell.PlatyPS                       |
 |Publish-CeleriumModule.ps1  |Publishes the built module to the PowerShell Gallery                                                         |
 
-PokeAPI endpoints all share the same shape (list, by id, by name), so the public functions are generated from the small `build/EndpointDefinitions.psd1` table instead of the spec. `New-PublicFunctions.ps1` validates the table against the newest spec in `docs` (every spec path must have a definition) and documents the response schema of each function. `Get-PokeEndpoint` & `Get-PokeMeta` are hand written. The scripts never delete files, public functions that are no longer generated are moved to `build/Archive/<date>`.
+PokeAPI endpoints all share the same shape (list, by id, by name), so the public functions are generated from the small `build/EndpointDefinitions.psd1` table instead of the spec. `New-Command.ps1` validates the table against the newest spec in `docs` (every spec path must have a definition) and documents the response schema of each function. `Get-PokeEndpoint` & `Get-PokeMeta` are hand written. The scripts never delete files, public functions that are no longer generated are moved to `build/Archive/<date>`.
 
 ```posh
 ./build/Install-Prerequisites.ps1
-./build/New-PublicFunctions.ps1
+./build/New-Command.ps1
 ./build/Invoke-PesterTests.ps1 -Version 3.0.0 -BuildTarget notBuilt
 ./build/Invoke-ModuleBuild.ps1 -Version 3.0.0
 ./build/Invoke-PesterTests.ps1 -Version 3.0.0 -BuildTarget built
 ./build/Invoke-HelpContent.ps1
 ```
 
-To support a newer version of PokeAPI, run `./build/Compare-PokeAPISpec.ps1` to see what changed in the online spec compared with the newest spec in `docs`. Run `./build/Get-PokeAPISpec.ps1` to download the online spec as `docs/PokeAPI-<version>.json` (a different file with the same name is first copied to `build/Archive`), add any new endpoint to `build/EndpointDefinitions.psd1`, then run `./build/New-PublicFunctions.ps1`.
+To support a newer version of PokeAPI, run `./build/Compare-PokeAPISpec.ps1` to see what changed in the online spec compared with the newest spec in `docs`. Run `./build/Get-PokeAPISpec.ps1` to download the online spec as `docs/PokeAPI-<version>.json` (a different file with the same name is first copied to `build/Archive`), add any new endpoint to `build/EndpointDefinitions.psd1`, then run `./build/New-Command.ps1`.
 
 **Live tests** make about 12 real, read-only GET requests to PokeAPI (spaced 500 ms apart). They are excluded unless the `Live` tag is included, the optional `POKEAPI_BASE_URI` environment variable points them at a self-hosted PokeAPI:
 
