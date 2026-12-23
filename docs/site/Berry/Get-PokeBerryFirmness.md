@@ -22,18 +22,19 @@ Gets berry firmnesses from PokeAPI
 
 ```
 Get-PokeBerryFirmness [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeBerryFirmness -Id <int> [-NoCache]
+Get-PokeBerryFirmness -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeBerryFirmness -Name <string> [-NoCache]
+Get-PokeBerryFirmness -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

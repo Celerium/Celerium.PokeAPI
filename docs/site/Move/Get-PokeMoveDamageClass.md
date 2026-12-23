@@ -22,18 +22,19 @@ Gets move damage classes from PokeAPI
 
 ```
 Get-PokeMoveDamageClass [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeMoveDamageClass -Id <int> [-NoCache]
+Get-PokeMoveDamageClass -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeMoveDamageClass -Name <string> [-NoCache]
+Get-PokeMoveDamageClass -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

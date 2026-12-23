@@ -22,18 +22,19 @@ Gets item categories from PokeAPI
 
 ```
 Get-PokeItemCategory [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeItemCategory -Id <int> [-NoCache]
+Get-PokeItemCategory -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeItemCategory -Name <string> [-NoCache]
+Get-PokeItemCategory -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

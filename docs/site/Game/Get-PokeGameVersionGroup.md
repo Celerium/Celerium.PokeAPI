@@ -22,18 +22,19 @@ Gets game version groups from PokeAPI
 
 ```
 Get-PokeGameVersionGroup [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeGameVersionGroup -Id <int> [-NoCache]
+Get-PokeGameVersionGroup -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeGameVersionGroup -Name <string> [-NoCache]
+Get-PokeGameVersionGroup -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

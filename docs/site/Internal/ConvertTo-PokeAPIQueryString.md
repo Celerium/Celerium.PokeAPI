@@ -21,7 +21,7 @@ Converts uri filter parameters
 ### __AllParameterSets
 
 ```
-ConvertTo-PokeAPIQueryString [[-UriFilter] <hashtable>] [-ResourceUri] <string>
+ConvertTo-PokeAPIQueryString [[-UriFilter] <hashtable>] [-ResourceUri] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

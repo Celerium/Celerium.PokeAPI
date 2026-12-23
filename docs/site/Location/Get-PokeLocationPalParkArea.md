@@ -22,19 +22,19 @@ Gets pal park areas from PokeAPI
 
 ```
 Get-PokeLocationPalParkArea [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>]
- [-NoCache]
+ [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeLocationPalParkArea -Id <int> [-NoCache]
+Get-PokeLocationPalParkArea -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeLocationPalParkArea -Name <string> [-NoCache]
+Get-PokeLocationPalParkArea -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

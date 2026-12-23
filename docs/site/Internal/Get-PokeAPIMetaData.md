@@ -21,7 +21,7 @@ Gets various Api metadata values
 ### __AllParameterSets
 
 ```
-Get-PokeAPIMetaData [[-BaseURI] <string>]
+Get-PokeAPIMetaData [[-BaseURI] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

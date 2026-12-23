@@ -22,13 +22,13 @@ Gets Pokemon characteristics from PokeAPI
 
 ```
 Get-PokePokemonCharacteristic [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>]
- [-NoCache]
+ [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonCharacteristic -Id <int> [-NoCache]
+Get-PokePokemonCharacteristic -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

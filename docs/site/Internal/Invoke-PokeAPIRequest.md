@@ -22,7 +22,7 @@ Makes an API request
 
 ```
 Invoke-PokeAPIRequest [[-Method] <string>] [-ResourceUri] <string> [[-UriFilter] <hashtable>]
- [-AllResults] [-NoCache]
+ [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,18 +22,19 @@ Gets Pokemon types from PokeAPI
 
 ```
 Get-PokePokemonType [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonType -Id <int> [-NoCache]
+Get-PokePokemonType -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonType -Name <string> [-NoCache]
+Get-PokePokemonType -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

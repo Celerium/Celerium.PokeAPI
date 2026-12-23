@@ -22,18 +22,19 @@ Gets contest types from PokeAPI
 
 ```
 Get-PokeContestType [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeContestType -Id <int> [-NoCache]
+Get-PokeContestType -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeContestType -Name <string> [-NoCache]
+Get-PokeContestType -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

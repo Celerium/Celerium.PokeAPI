@@ -22,18 +22,19 @@ Gets Pokemon from PokeAPI
 
 ```
 Get-PokePokemon [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemon -Id <int> [-NoCache]
+Get-PokePokemon -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemon -Name <string> [-NoCache]
+Get-PokePokemon -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

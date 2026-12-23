@@ -22,18 +22,19 @@ Gets item fling effects from PokeAPI
 
 ```
 Get-PokeItemFlingEffect [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeItemFlingEffect -Id <int> [-NoCache]
+Get-PokeItemFlingEffect -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeItemFlingEffect -Name <string> [-NoCache]
+Get-PokeItemFlingEffect -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

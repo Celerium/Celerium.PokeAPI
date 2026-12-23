@@ -21,7 +21,7 @@ Shows the PokeAPI base URI global variable.
 ### __AllParameterSets
 
 ```
-Get-PokeAPIBaseURI
+Get-PokeAPIBaseURI [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,18 +22,19 @@ Gets Pokemon shapes from PokeAPI
 
 ```
 Get-PokePokemonShape [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonShape -Id <int> [-NoCache]
+Get-PokePokemonShape -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonShape -Name <string> [-NoCache]
+Get-PokePokemonShape -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Removes the PokeAPI base URI global variable.
 ### __AllParameterSets
 
 ```
-Remove-PokeAPIBaseURI [-WhatIf] [-Confirm]
+Remove-PokeAPIBaseURI [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

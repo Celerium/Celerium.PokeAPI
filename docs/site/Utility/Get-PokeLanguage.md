@@ -22,18 +22,19 @@ Gets languages from PokeAPI
 
 ```
 Get-PokeLanguage [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeLanguage -Id <int> [-NoCache]
+Get-PokeLanguage -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeLanguage -Name <string> [-NoCache]
+Get-PokeLanguage -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

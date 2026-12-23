@@ -22,18 +22,19 @@ Gets regions from PokeAPI
 
 ```
 Get-PokeLocationRegion [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeLocationRegion -Id <int> [-NoCache]
+Get-PokeLocationRegion -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeLocationRegion -Name <string> [-NoCache]
+Get-PokeLocationRegion -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,18 +22,19 @@ Gets currencies from PokeAPI
 
 ```
 Get-PokeCurrency [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeCurrency -Id <int> [-NoCache]
+Get-PokeCurrency -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeCurrency -Name <string> [-NoCache]
+Get-PokeCurrency -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

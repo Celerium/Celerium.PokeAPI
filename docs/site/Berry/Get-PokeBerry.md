@@ -22,18 +22,19 @@ Gets berries from PokeAPI
 
 ```
 Get-PokeBerry [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeBerry -Id <int> [-NoCache]
+Get-PokeBerry -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeBerry -Name <string> [-NoCache]
+Get-PokeBerry -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

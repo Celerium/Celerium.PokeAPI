@@ -22,13 +22,14 @@ Gets the saved PokeAPI configuration settings
 
 ```
 Get-PokeAPIModuleSettings [-PokeAPIConfigPath <string>] [-PokeAPIConfigFile <string>]
+ [<CommonParameters>]
 ```
 
 ### Show
 
 ```
 Get-PokeAPIModuleSettings -OpenConfigFile [-PokeAPIConfigPath <string>]
- [-PokeAPIConfigFile <string>]
+ [-PokeAPIConfigFile <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

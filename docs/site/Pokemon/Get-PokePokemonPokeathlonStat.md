@@ -22,19 +22,19 @@ Gets Pokeathlon stats from PokeAPI
 
 ```
 Get-PokePokemonPokeathlonStat [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>]
- [-NoCache]
+ [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonPokeathlonStat -Id <int> [-NoCache]
+Get-PokePokemonPokeathlonStat -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonPokeathlonStat -Name <string> [-NoCache]
+Get-PokePokemonPokeathlonStat -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

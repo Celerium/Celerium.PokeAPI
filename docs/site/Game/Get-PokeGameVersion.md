@@ -22,18 +22,19 @@ Gets game versions from PokeAPI
 
 ```
 Get-PokeGameVersion [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeGameVersion -Id <int> [-NoCache]
+Get-PokeGameVersion -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeGameVersion -Name <string> [-NoCache]
+Get-PokeGameVersion -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

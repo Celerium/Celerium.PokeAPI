@@ -22,18 +22,19 @@ Gets move ailments from PokeAPI
 
 ```
 Get-PokeMoveAilment [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeMoveAilment -Id <int> [-NoCache]
+Get-PokeMoveAilment -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeMoveAilment -Name <string> [-NoCache]
+Get-PokeMoveAilment -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

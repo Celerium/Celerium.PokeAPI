@@ -21,7 +21,7 @@ Removes all cached PokeAPI responses
 ### __AllParameterSets
 
 ```
-Remove-PokeAPICache [-WhatIf] [-Confirm]
+Remove-PokeAPICache [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

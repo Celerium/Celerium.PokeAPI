@@ -22,18 +22,19 @@ Gets growth rates from PokeAPI
 
 ```
 Get-PokePokemonGrowthRate [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonGrowthRate -Id <int> [-NoCache]
+Get-PokePokemonGrowthRate -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonGrowthRate -Name <string> [-NoCache]
+Get-PokePokemonGrowthRate -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

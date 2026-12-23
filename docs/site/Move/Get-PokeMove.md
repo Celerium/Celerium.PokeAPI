@@ -22,18 +22,19 @@ Gets moves from PokeAPI
 
 ```
 Get-PokeMove [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeMove -Id <int> [-NoCache]
+Get-PokeMove -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeMove -Name <string> [-NoCache]
+Get-PokeMove -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

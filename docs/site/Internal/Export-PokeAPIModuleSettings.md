@@ -22,7 +22,7 @@ Exports the PokeAPI BaseURI configuration information to file.
 
 ```
 Export-PokeAPIModuleSettings [-PokeAPIConfigPath <string>] [-PokeAPIConfigFile <string>] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

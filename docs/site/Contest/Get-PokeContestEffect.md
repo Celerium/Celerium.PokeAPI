@@ -22,12 +22,13 @@ Gets contest effects from PokeAPI
 
 ```
 Get-PokeContestEffect [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeContestEffect -Id <int> [-NoCache]
+Get-PokeContestEffect -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

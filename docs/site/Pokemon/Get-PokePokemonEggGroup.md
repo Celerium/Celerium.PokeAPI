@@ -22,18 +22,19 @@ Gets egg groups from PokeAPI
 
 ```
 Get-PokePokemonEggGroup [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonEggGroup -Id <int> [-NoCache]
+Get-PokePokemonEggGroup -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonEggGroup -Name <string> [-NoCache]
+Get-PokePokemonEggGroup -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

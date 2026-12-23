@@ -21,7 +21,7 @@ Gets endpoints from PokeAPI
 ### __AllParameterSets
 
 ```
-Get-PokeEndpoint [-NoCache]
+Get-PokeEndpoint [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

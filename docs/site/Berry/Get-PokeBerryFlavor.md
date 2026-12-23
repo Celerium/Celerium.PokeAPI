@@ -22,18 +22,19 @@ Gets berry flavors from PokeAPI
 
 ```
 Get-PokeBerryFlavor [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeBerryFlavor -Id <int> [-NoCache]
+Get-PokeBerryFlavor -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeBerryFlavor -Name <string> [-NoCache]
+Get-PokeBerryFlavor -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES
