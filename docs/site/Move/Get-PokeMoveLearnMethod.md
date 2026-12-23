@@ -22,18 +22,19 @@ Gets move learn methods from PokeAPI
 
 ```
 Get-PokeMoveLearnMethod [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeMoveLearnMethod -Id <int> [-NoCache]
+Get-PokeMoveLearnMethod -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeMoveLearnMethod -Name <string> [-NoCache]
+Get-PokeMoveLearnMethod -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

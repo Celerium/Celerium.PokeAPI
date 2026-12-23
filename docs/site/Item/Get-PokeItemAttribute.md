@@ -22,18 +22,19 @@ Gets item attributes from PokeAPI
 
 ```
 Get-PokeItemAttribute [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeItemAttribute -Id <int> [-NoCache]
+Get-PokeItemAttribute -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeItemAttribute -Name <string> [-NoCache]
+Get-PokeItemAttribute -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

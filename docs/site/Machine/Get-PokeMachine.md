@@ -22,12 +22,13 @@ Gets machines from PokeAPI
 
 ```
 Get-PokeMachine [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeMachine -Id <int> [-NoCache]
+Get-PokeMachine -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

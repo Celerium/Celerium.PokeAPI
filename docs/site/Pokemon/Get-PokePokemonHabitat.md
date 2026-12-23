@@ -22,18 +22,19 @@ Gets Pokemon habitats from PokeAPI
 
 ```
 Get-PokePokemonHabitat [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonHabitat -Id <int> [-NoCache]
+Get-PokePokemonHabitat -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonHabitat -Name <string> [-NoCache]
+Get-PokePokemonHabitat -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

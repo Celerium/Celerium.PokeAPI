@@ -22,18 +22,19 @@ Gets item pockets from PokeAPI
 
 ```
 Get-PokeItemPocket [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeItemPocket -Id <int> [-NoCache]
+Get-PokeItemPocket -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeItemPocket -Name <string> [-NoCache]
+Get-PokeItemPocket -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

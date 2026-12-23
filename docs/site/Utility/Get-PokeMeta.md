@@ -21,7 +21,7 @@ Gets metadata about the PokeAPI deployment
 ### __AllParameterSets
 
 ```
-Get-PokeMeta [-NoCache]
+Get-PokeMeta [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

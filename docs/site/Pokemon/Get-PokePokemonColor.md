@@ -22,18 +22,19 @@ Gets Pokemon colors from PokeAPI
 
 ```
 Get-PokePokemonColor [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonColor -Id <int> [-NoCache]
+Get-PokePokemonColor -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonColor -Name <string> [-NoCache]
+Get-PokePokemonColor -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

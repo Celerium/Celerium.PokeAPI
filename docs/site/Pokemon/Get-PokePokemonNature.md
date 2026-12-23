@@ -22,18 +22,19 @@ Gets natures from PokeAPI
 
 ```
 Get-PokePokemonNature [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonNature -Id <int> [-NoCache]
+Get-PokePokemonNature -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonNature -Name <string> [-NoCache]
+Get-PokePokemonNature -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

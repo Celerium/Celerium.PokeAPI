@@ -22,18 +22,19 @@ Gets encounter conditions from PokeAPI
 
 ```
 Get-PokeEncounterCondition [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeEncounterCondition -Id <int> [-NoCache]
+Get-PokeEncounterCondition -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeEncounterCondition -Name <string> [-NoCache]
+Get-PokeEncounterCondition -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

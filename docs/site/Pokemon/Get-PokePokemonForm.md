@@ -22,18 +22,19 @@ Gets Pokemon forms from PokeAPI
 
 ```
 Get-PokePokemonForm [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonForm -Id <int> [-NoCache]
+Get-PokePokemonForm -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonForm -Name <string> [-NoCache]
+Get-PokePokemonForm -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

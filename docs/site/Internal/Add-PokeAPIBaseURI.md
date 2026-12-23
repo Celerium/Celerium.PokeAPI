@@ -21,7 +21,7 @@ Sets the base URI for the PokeAPI connection.
 ### __AllParameterSets
 
 ```
-Add-PokeAPIBaseURI [[-BaseURI] <string>] [-WhatIf] [-Confirm]
+Add-PokeAPIBaseURI [[-BaseURI] <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

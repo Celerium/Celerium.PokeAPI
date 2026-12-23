@@ -22,18 +22,19 @@ Gets move battle styles from PokeAPI
 
 ```
 Get-PokeMoveBattleStyle [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeMoveBattleStyle -Id <int> [-NoCache]
+Get-PokeMoveBattleStyle -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeMoveBattleStyle -Name <string> [-NoCache]
+Get-PokeMoveBattleStyle -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

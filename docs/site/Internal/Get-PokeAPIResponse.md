@@ -21,7 +21,7 @@ Gets a single response from PokeAPI
 ### __AllParameterSets
 
 ```
-Get-PokeAPIResponse [-Uri] <string> [[-CacheMinutes] <int>] [-NoCache]
+Get-PokeAPIResponse [-Uri] <string> [[-CacheMinutes] <int>] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

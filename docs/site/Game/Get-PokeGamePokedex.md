@@ -22,18 +22,19 @@ Gets game pokedexes from PokeAPI
 
 ```
 Get-PokeGamePokedex [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeGamePokedex -Id <int> [-NoCache]
+Get-PokeGamePokedex -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeGamePokedex -Name <string> [-NoCache]
+Get-PokeGamePokedex -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

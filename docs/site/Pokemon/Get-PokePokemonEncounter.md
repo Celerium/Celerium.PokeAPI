@@ -21,13 +21,13 @@ Gets Pokemon location areas from PokeAPI
 ### ById (Default)
 
 ```
-Get-PokePokemonEncounter -Id <int> [-NoCache]
+Get-PokePokemonEncounter -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonEncounter -Name <string> [-NoCache]
+Get-PokePokemonEncounter -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

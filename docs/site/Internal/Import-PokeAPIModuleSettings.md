@@ -22,6 +22,7 @@ Imports the PokeAPI BaseURI information to the current session.
 
 ```
 Import-PokeAPIModuleSettings [-PokeAPIConfigPath <string>] [-PokeAPIConfigFile <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

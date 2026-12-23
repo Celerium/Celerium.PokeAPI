@@ -22,6 +22,7 @@ Removes the stored PokeAPI configuration folder.
 
 ```
 Remove-PokeAPIModuleSettings [-PokeAPIConfigPath <string>] [-AndVariables] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

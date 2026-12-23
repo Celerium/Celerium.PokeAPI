@@ -22,18 +22,19 @@ Gets move categories from PokeAPI
 
 ```
 Get-PokeMoveCategory [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeMoveCategory -Id <int> [-NoCache]
+Get-PokeMoveCategory -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeMoveCategory -Name <string> [-NoCache]
+Get-PokeMoveCategory -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

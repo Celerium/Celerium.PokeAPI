@@ -22,18 +22,19 @@ Gets game generations from PokeAPI
 
 ```
 Get-PokeGameGeneration [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeGameGeneration -Id <int> [-NoCache]
+Get-PokeGameGeneration -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeGameGeneration -Name <string> [-NoCache]
+Get-PokeGameGeneration -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

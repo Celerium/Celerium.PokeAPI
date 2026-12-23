@@ -22,12 +22,13 @@ Gets evolution chains from PokeAPI
 
 ```
 Get-PokeEvolutionChain [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeEvolutionChain -Id <int> [-NoCache]
+Get-PokeEvolutionChain -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

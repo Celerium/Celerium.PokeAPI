@@ -22,18 +22,19 @@ Gets encounter methods from PokeAPI
 
 ```
 Get-PokeEncounterMethod [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeEncounterMethod -Id <int> [-NoCache]
+Get-PokeEncounterMethod -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeEncounterMethod -Name <string> [-NoCache]
+Get-PokeEncounterMethod -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

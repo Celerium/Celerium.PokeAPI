@@ -22,18 +22,19 @@ Gets evolution triggers from PokeAPI
 
 ```
 Get-PokeEvolutionTrigger [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeEvolutionTrigger -Id <int> [-NoCache]
+Get-PokeEvolutionTrigger -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeEvolutionTrigger -Name <string> [-NoCache]
+Get-PokeEvolutionTrigger -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

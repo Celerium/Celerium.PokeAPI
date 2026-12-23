@@ -21,7 +21,7 @@ Initializes the PokeAPI module settings.
 ### __AllParameterSets
 
 ```
-Initialize-PokeAPIModuleSettings [-WhatIf] [-Confirm]
+Initialize-PokeAPIModuleSettings [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

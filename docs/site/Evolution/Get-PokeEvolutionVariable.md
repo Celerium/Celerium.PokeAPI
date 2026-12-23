@@ -22,18 +22,19 @@ Gets evolution variables from PokeAPI
 
 ```
 Get-PokeEvolutionVariable [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokeEvolutionVariable -Id <int> [-NoCache]
+Get-PokeEvolutionVariable -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokeEvolutionVariable -Name <string> [-NoCache]
+Get-PokeEvolutionVariable -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,18 +22,19 @@ Gets Pokemon stats from PokeAPI
 
 ```
 Get-PokePokemonStat [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonStat -Id <int> [-NoCache]
+Get-PokePokemonStat -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonStat -Name <string> [-NoCache]
+Get-PokePokemonStat -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

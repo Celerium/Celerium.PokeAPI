@@ -22,18 +22,19 @@ Gets Pokemon abilities from PokeAPI
 
 ```
 Get-PokePokemonAbility [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonAbility -Id <int> [-NoCache]
+Get-PokePokemonAbility -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonAbility -Name <string> [-NoCache]
+Get-PokePokemonAbility -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

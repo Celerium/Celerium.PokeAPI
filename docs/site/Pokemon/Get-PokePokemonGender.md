@@ -22,18 +22,19 @@ Gets genders from PokeAPI
 
 ```
 Get-PokePokemonGender [-Offset <int>] [-Limit <int>] [-AllResults] [-Query <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-PokePokemonGender -Id <int> [-NoCache]
+Get-PokePokemonGender -Id <int> [-NoCache] [<CommonParameters>]
 ```
 
 ### ByName
 
 ```
-Get-PokePokemonGender -Name <string> [-NoCache]
+Get-PokePokemonGender -Name <string> [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES
